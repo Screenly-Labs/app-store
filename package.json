@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@iconify-json/lucide": "^1.2.157",
+    "@iconify-json/lucide": "^1.2.160",
     "@iconify/tailwind4": "^1.2.3",
     "@tailwindcss/postcss": "^4.3.5",
     "eslint": "^10.15.0",
