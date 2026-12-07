@@ -21,13 +21,13 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@iconify-json/lucide": "^1.2.160",
+    "@iconify-json/lucide": "^1.2.164",
     "@iconify/tailwind4": "^1.2.3",
     "@tailwindcss/postcss": "^4.3.5",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0",
-    "playwright": "^1.65.1",
-    "postcss": "^8.5.33",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "playwright": "^1.65.2",
+    "postcss": "^8.5.34",
     "postcss-cli": "^12.0.0",
     "tailwindcss": "^4.3.5"
   }
