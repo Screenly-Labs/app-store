@@ -3,5 +3,5 @@
 import * as Sentry from '@sentry/browser';
 
 Sentry.init({
-  dsn: 'https://e53dc4f3040b4184ac750942cde4b4b3@sentry.io/193319',
+  dsn: 'https://b1c96eb1dc970f04c5f22ac0fc264400@sentry.srly.io/5',
 });
